@@ -1,6 +1,6 @@
 {
   "redirects": [
     { "source": "/academy", "destination": "https://academy.uncountable.com/", "permanent": true },
-    { "source": "/academy/:path*", "destination": "https://academy.uncountable.com/:path*", "permanent": true }
+    { "source": "/academy/(.*)", "destination": "https://academy.uncountable.com/$1", "permanent": true }
   ]
 }
