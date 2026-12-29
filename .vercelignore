@@ -1,0 +1,5 @@
+# Claude Code files: keep in the repo, never publish on the site
+/.claude
+/.agents
+/CLAUDE.md
+/skills-lock.json
